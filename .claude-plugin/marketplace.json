@@ -1,0 +1,11 @@
+{
+  "name": "ship-both",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "ship-both",
+      "source": "./",
+      "description": "Mac and Windows from the first commit"
+    }
+  ]
+}
