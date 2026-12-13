@@ -1,0 +1,7 @@
+{
+  "name": "ship-both",
+  "description": "Build on Mac, ship on Windows too: portability rules, platform layer, dual-platform CI",
+  "version": "0.1.0",
+  "author": { "name": "Prajwal Sinha" },
+  "skills": ["./skills/ship-both"]
+}
